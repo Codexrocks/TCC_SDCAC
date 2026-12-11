@@ -9,29 +9,32 @@
 > data do retrato. É o que impede esta página de dizer "amanhã" três dias
 > depois — que foi exatamente o que o cronograma fez em 26/09/2026.
 
-<!-- QUADRO:gerado-em 2026-12-10 -->
+<!-- QUADRO:gerado-em 2026-12-11 -->
 
 **TCC_SDCAC** · TCC 2026/2 · Prof. Euzébio D. de Souza
 
-**Retrato de 10/12/2026.** Entrega do TCC em **10/12/2026**, daqui a **0 dias**.
+**Retrato de 11/12/2026.** Entrega do TCC em **10/12/2026**, daqui a **-1 dias**.
 
 ## Resumo
 
 | Coluna | Itens |
 |---|---|
-| ⚠️ Atrasado | 1 |
+| ⚠️ Atrasado | 4 |
 | ▶️ Em curso | 1 |
-| ⏳ A vencer em 7 dias | 3 |
+| ⏳ A vencer em 7 dias | 0 |
 | 🗓️ Depois | 3 |
 | ✅ Feito | 66 |
 
 ## ⚠️ Atrasado
 
-1 item.
+4 itens.
 
 | Tipo | Item | O que é | Quem | Prazo | Situação |
 |---|---|---|---|---|---|
-| Semana | **S14** | artigo/05-conclusao.md | Davi (caneta) | 27/11/2026 a 03/12/2026 | ⚠️ Atrasado há 7 dias |
+| Professor | ****Entrega do TCC**** |  | Todos | 10/12/2026 | ⚠️ Atrasado há 1 dia |
+| Marco | **M5 · Entrega** | Artigo diagramado e submetido | Todos | 10/12/2026 | ⚠️ Atrasado há 1 dia |
+| Semana | **S14** | artigo/05-conclusao.md | Davi (caneta) | 27/11/2026 a 03/12/2026 | ⚠️ Atrasado há 8 dias |
+| Semana | **S15** | Versão final diagramada · ENTREGA 10/12 | Todos | 04/12/2026 a 10/12/2026 | ⚠️ Atrasado há 1 dia |
 
 ## ▶️ Em curso
 
@@ -39,17 +42,11 @@
 
 | Tipo | Item | O que é | Quem | Prazo | Situação |
 |---|---|---|---|---|---|
-| Semana | **S15** | Versão final diagramada · ENTREGA 10/12 | Todos | 04/12/2026 a 10/12/2026 | ▶️ Em curso · 0 dias até o fim |
+| Semana | **S16** | Slides, ensaio cronometrado, defesa | Todos | a partir de 11/12/2026 | ▶️ Em curso |
 
 ## ⏳ A vencer em 7 dias
 
-3 itens.
-
-| Tipo | Item | O que é | Quem | Prazo | Situação |
-|---|---|---|---|---|---|
-| Professor | ****Entrega do TCC**** |  | Todos | 10/12/2026 | ⏳ Vence hoje |
-| Marco | **M5 · Entrega** | Artigo diagramado e submetido | Todos | 10/12/2026 | ⏳ Vence hoje |
-| Semana | **S16** | Slides, ensaio cronometrado, defesa | Todos | a partir de 11/12/2026 | ⏳ Vence em 1 dia |
+Nada nesta coluna.
 
 ## 🗓️ Depois
 
@@ -142,7 +139,6 @@ atrito.
 
 | Semana | Entregável | Critério de aceite | Quem |
 |---|---|---|---|
-| **S15** | Versão final diagramada · ENTREGA 10/12 | 8 a 12 páginas no template do professor · zero referência não conferida · responsabilidade autoral | Todos |
 | **S16** | Slides, ensaio cronometrado, defesa | Cada integrante apresenta qualquer seção sob sorteio | Todos |
 
 ## O que está em andamento
@@ -169,13 +165,13 @@ que some mais fácil de vista.
 
 | Onde | O que falta | Quem | Aberta desde | Idade |
 |---|---|---|---|---|
-| `docs/usabilidade.md § 6.2` | Formulação exata e porcentagem de Nielsen e Landauer | Filipe | 03/09/2026 | 98 dias |
-| `docs/usabilidade.md § 6.3` | Limites exatos de cada faixa adjetiva do SUS, em Bangor, Kortum e Miller (2009) | Filipe | 03/09/2026 | 98 dias |
-| `docs/usabilidade.md § 9` | Edição e ano da obra de Shneiderman efetivamente consultada | Filipe | 03/09/2026 | 98 dias |
-| `artigo/01-introducao.md — caso Target, 2013` | Confirmar na fonte: RILEY; ELGIN; LAWRENCE; MATLACK, Bloomberg Businessweek, 13 mar. 2014 | Yasmin | 10/11/2026 | 30 dias |
-| `artigo/01-introducao.md — caso GE / Zheng, 2018` | Confirmar na fonte: U.S. DOJ, Niskayuna man charged theft trade secrets, 2018 | Yasmin | 10/11/2026 | 30 dias |
-| `artigo/01-introducao.md — caso Capital One, 2019` | Confirmar na fonte: U.S. DOJ, usao-wdwa. **O próprio insumo admite estar incompleto**, com URL genérica | Yasmin | 10/11/2026 | 30 dias |
-| `artigo/01-introducao.md — caso Tesla / Tripp, 2018` | Confirmar na fonte: petição inicial Tesla, Inc. v. Martin Tripp (Nevada) ou GovInfoSecurity, 2018 | Yasmin | 10/11/2026 | 30 dias |
+| `docs/usabilidade.md § 6.2` | Formulação exata e porcentagem de Nielsen e Landauer | Filipe | 03/09/2026 | 99 dias |
+| `docs/usabilidade.md § 6.3` | Limites exatos de cada faixa adjetiva do SUS, em Bangor, Kortum e Miller (2009) | Filipe | 03/09/2026 | 99 dias |
+| `docs/usabilidade.md § 9` | Edição e ano da obra de Shneiderman efetivamente consultada | Filipe | 03/09/2026 | 99 dias |
+| `artigo/01-introducao.md — caso Target, 2013` | Confirmar na fonte: RILEY; ELGIN; LAWRENCE; MATLACK, Bloomberg Businessweek, 13 mar. 2014 | Yasmin | 10/11/2026 | 31 dias |
+| `artigo/01-introducao.md — caso GE / Zheng, 2018` | Confirmar na fonte: U.S. DOJ, Niskayuna man charged theft trade secrets, 2018 | Yasmin | 10/11/2026 | 31 dias |
+| `artigo/01-introducao.md — caso Capital One, 2019` | Confirmar na fonte: U.S. DOJ, usao-wdwa. **O próprio insumo admite estar incompleto**, com URL genérica | Yasmin | 10/11/2026 | 31 dias |
+| `artigo/01-introducao.md — caso Tesla / Tripp, 2018` | Confirmar na fonte: petição inicial Tesla, Inc. v. Martin Tripp (Nevada) ou GovInfoSecurity, 2018 | Yasmin | 10/11/2026 | 31 dias |
 
 ## O que ficou fora desta versão
 
